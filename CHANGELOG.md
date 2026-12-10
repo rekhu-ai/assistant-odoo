@@ -3,6 +3,10 @@
 All notable changes to Rekhu Assistant for Odoo. The version in each Odoo branch is the series followed by this
 version: 17.0.1.0.0, 18.0.1.0.0, 19.0.1.0.0 and 20.0.1.0.0 are all 1.0.0.
 
+## 1.0.7
+
+- The comment on the platform call names no model maker. Nothing changes in how the assistant works.
+
 ## 1.0.6
 
 - **The version in Settings.** Settings → Rekhu Assistant shows the version this database runs, with the Odoo version, at the top of Account. When the server already holds newer files that the database has not loaded yet, it says which version waits, and that Apps → Rekhu Assistant → Upgrade loads it. Before, the version showed only in developer mode, on the module's technical data.
